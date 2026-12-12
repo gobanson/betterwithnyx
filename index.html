@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NYX — Better With NYX</title>
+    <meta name="description" content="A new experience is coming. Better With NYX.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #050505;
+            color: #fff;
+            min-height: 100vh;
+            overflow: hidden;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .logo {
+            font-size: clamp(100px, 18vw, 220px);
+            font-weight: 900;
+            letter-spacing: -0.095em;
+            padding-right: 0.095em;
+            line-height: 1;
+            animation: appear 1.5s ease forwards;
+        }
+
+        .tagline {
+            margin-top: 28px;
+            font-size: 11px;
+            letter-spacing: 7px;
+            color: #777;
+            animation: appear 2s ease forwards;
+        }
+
+        .light {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(
+                circle,
+                rgba(255,255,255,0.055),
+                transparent 70%
+            );
+            pointer-events: none;
+            animation: breathe 5s ease-in-out infinite;
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 35px;
+            font-size: 9px;
+            letter-spacing: 3px;
+            color: #333;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes breathe {
+            0%, 100% {
+                transform: scale(0.9);
+                opacity: 0.5;
+            }
+            50% {
+                transform: scale(1.15);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="light"></div>
+
+        <h1 class="logo">NYX</h1>
+
+        <p class="tagline">BETTER WITH NYX.</p>
+
+        <div class="footer">
+            A NEW EXPERIENCE IS COMING
+        </div>
+
+    </main>
+
+</body>
+</html>
